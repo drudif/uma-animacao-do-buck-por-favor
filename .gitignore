@@ -1,0 +1,13 @@
+# Segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.claude/settings.local.json
+
+# Sistema e caches
+.DS_Store
+__pycache__/
+*.py[cod]
+node_modules/
